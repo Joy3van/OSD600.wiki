@@ -15,8 +15,7 @@ While learning this, tried to follow and use code command in WSL but failed, sta
 ***
 
 ## Command Learnt
-***
-
+```
 git clone
 git status
 git init
@@ -26,4 +25,4 @@ git commit (-m)
 git add
 git rm
 git diff
-***
+```
